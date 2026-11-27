@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>놀면서 배워요 · Play and Learn</title><meta name="description" content="Korean letters and numbers games for kids">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap">
+<style>
+:root{--bg:#f3f6ff;--card:#fff;--ink:#22304a;--ink2:#5b6a85;--line:#cfd8ee;--coral:#ff6b5e;--sky:#3f8cf0;--grass:#2fae7d;--sun:#ffc93c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#151c31;--card:#26314f;--ink:#f1f5ff;--ink2:#a9b6d3;--line:#36446b;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#151c31;--card:#26314f;--ink:#f1f5ff;--ink2:#a9b6d3;--line:#36446b;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font-family:'Gowun Dodum','Apple SD Gothic Neo','Noto Sans KR',sans-serif;-webkit-tap-highlight-color:transparent}
+main{max-width:860px;margin:0 auto;padding:28px 16px 40px;display:flex;flex-direction:column;gap:22px;min-height:100vh}
+h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(32px,8vw,52px);margin:8px 0 0;text-align:center;line-height:1.15}
+h1 span:nth-child(4n+1){color:var(--coral)}h1 span:nth-child(4n+2){color:var(--sky)}h1 span:nth-child(4n+3){color:var(--grass)}h1 span:nth-child(4n){color:#e8a60c}
+.sub{margin:0;text-align:center;color:var(--ink2);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 18px 22px;border-radius:26px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:0 6px 0 var(--line);transition:transform .1s}
+.card:active{transform:translateY(4px);box-shadow:0 2px 0 var(--line)}
+.pic{font-family:'Jua',sans-serif;font-size:clamp(52px,14vw,76px);line-height:1;display:flex;gap:6px}
+.pic b{font-weight:400;width:1.25em;height:1.35em;display:grid;place-items:center;border-radius:.28em;color:#fff;box-shadow:0 .08em 0 rgba(0,0,0,.18)}
+.name{font-family:'Jua',sans-serif;font-size:28px}
+.desc{color:var(--ink2);font-size:15px;text-align:center;line-height:1.5;margin:0}
+.go{margin-top:6px;font-family:'Jua',sans-serif;font-size:20px;color:#fff;background:var(--coral);padding:10px 26px;border-radius:16px;box-shadow:0 4px 0 #c9483d}
+.foot{margin-top:auto;text-align:center;color:var(--ink2);font-size:14px;line-height:1.7}
+.foot a{color:var(--ink2)}
+.lang{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.lang a{min-width:200px;text-align:center;font-family:'Jua',sans-serif;font-size:26px;padding:18px 24px;border-radius:22px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:0 6px 0 var(--line)}
+</style></head><body><main><h1><span>놀</span><span>면</span><span>서</span> <span>배</span><span>워</span><span>요</span></h1><p class="sub">Play and Learn</p><div class="lang"><a href="ko/index.html">한국어</a><a href="en/index.html">English</a></div></main></body></html>
