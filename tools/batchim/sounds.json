@@ -1,0 +1,1516 @@
+{
+ "ko": [
+  {
+   "key": "강",
+   "text": "강",
+   "voice": "ko"
+  },
+  {
+   "key": "간",
+   "text": "간",
+   "voice": "ko"
+  },
+  {
+   "key": "감",
+   "text": "감",
+   "voice": "ko"
+  },
+  {
+   "key": "갈",
+   "text": "갈",
+   "voice": "ko"
+  },
+  {
+   "key": "각",
+   "text": "각",
+   "voice": "ko"
+  },
+  {
+   "key": "갑",
+   "text": "갑",
+   "voice": "ko"
+  },
+  {
+   "key": "공",
+   "text": "공",
+   "voice": "ko"
+  },
+  {
+   "key": "곤",
+   "text": "곤",
+   "voice": "ko"
+  },
+  {
+   "key": "곰",
+   "text": "곰",
+   "voice": "ko"
+  },
+  {
+   "key": "골",
+   "text": "골",
+   "voice": "ko"
+  },
+  {
+   "key": "곡",
+   "text": "곡",
+   "voice": "ko"
+  },
+  {
+   "key": "곱",
+   "text": "곱",
+   "voice": "ko"
+  },
+  {
+   "key": "궁",
+   "text": "궁",
+   "voice": "ko"
+  },
+  {
+   "key": "군",
+   "text": "군",
+   "voice": "ko"
+  },
+  {
+   "key": "굼",
+   "text": "굼",
+   "voice": "ko"
+  },
+  {
+   "key": "굴",
+   "text": "굴",
+   "voice": "ko"
+  },
+  {
+   "key": "국",
+   "text": "국",
+   "voice": "ko"
+  },
+  {
+   "key": "굽",
+   "text": "굽",
+   "voice": "ko"
+  },
+  {
+   "key": "콩",
+   "text": "콩",
+   "voice": "ko"
+  },
+  {
+   "key": "콘",
+   "text": "콘",
+   "voice": "ko"
+  },
+  {
+   "key": "콤",
+   "text": "콤",
+   "voice": "ko"
+  },
+  {
+   "key": "콜",
+   "text": "콜",
+   "voice": "ko"
+  },
+  {
+   "key": "콕",
+   "text": "콕",
+   "voice": "ko"
+  },
+  {
+   "key": "콥",
+   "text": "콥",
+   "voice": "ko"
+  },
+  {
+   "key": "방",
+   "text": "방",
+   "voice": "ko"
+  },
+  {
+   "key": "반",
+   "text": "반",
+   "voice": "ko"
+  },
+  {
+   "key": "밤",
+   "text": "밤",
+   "voice": "ko"
+  },
+  {
+   "key": "발",
+   "text": "발",
+   "voice": "ko"
+  },
+  {
+   "key": "박",
+   "text": "박",
+   "voice": "ko"
+  },
+  {
+   "key": "밥",
+   "text": "밥",
+   "voice": "ko"
+  },
+  {
+   "key": "상",
+   "text": "상",
+   "voice": "ko"
+  },
+  {
+   "key": "산",
+   "text": "산",
+   "voice": "ko"
+  },
+  {
+   "key": "삼",
+   "text": "삼",
+   "voice": "ko"
+  },
+  {
+   "key": "살",
+   "text": "살",
+   "voice": "ko"
+  },
+  {
+   "key": "삭",
+   "text": "삭",
+   "voice": "ko"
+  },
+  {
+   "key": "삽",
+   "text": "삽",
+   "voice": "ko"
+  },
+  {
+   "key": "송",
+   "text": "송",
+   "voice": "ko"
+  },
+  {
+   "key": "손",
+   "text": "손",
+   "voice": "ko"
+  },
+  {
+   "key": "솜",
+   "text": "솜",
+   "voice": "ko"
+  },
+  {
+   "key": "솔",
+   "text": "솔",
+   "voice": "ko"
+  },
+  {
+   "key": "속",
+   "text": "속",
+   "voice": "ko"
+  },
+  {
+   "key": "솝",
+   "text": "솝",
+   "voice": "ko"
+  },
+  {
+   "key": "눙",
+   "text": "눙",
+   "voice": "ko"
+  },
+  {
+   "key": "눈",
+   "text": "눈",
+   "voice": "ko"
+  },
+  {
+   "key": "눔",
+   "text": "눔",
+   "voice": "ko"
+  },
+  {
+   "key": "눌",
+   "text": "눌",
+   "voice": "ko"
+  },
+  {
+   "key": "눅",
+   "text": "눅",
+   "voice": "ko"
+  },
+  {
+   "key": "눕",
+   "text": "눕",
+   "voice": "ko"
+  },
+  {
+   "key": "동",
+   "text": "동",
+   "voice": "ko"
+  },
+  {
+   "key": "돈",
+   "text": "돈",
+   "voice": "ko"
+  },
+  {
+   "key": "돔",
+   "text": "돔",
+   "voice": "ko"
+  },
+  {
+   "key": "돌",
+   "text": "돌",
+   "voice": "ko"
+  },
+  {
+   "key": "독",
+   "text": "독",
+   "voice": "ko"
+  },
+  {
+   "key": "돕",
+   "text": "돕",
+   "voice": "ko"
+  },
+  {
+   "key": "당",
+   "text": "당",
+   "voice": "ko"
+  },
+  {
+   "key": "단",
+   "text": "단",
+   "voice": "ko"
+  },
+  {
+   "key": "담",
+   "text": "담",
+   "voice": "ko"
+  },
+  {
+   "key": "달",
+   "text": "달",
+   "voice": "ko"
+  },
+  {
+   "key": "닥",
+   "text": "닥",
+   "voice": "ko"
+  },
+  {
+   "key": "답",
+   "text": "답",
+   "voice": "ko"
+  },
+  {
+   "key": "뭉",
+   "text": "뭉",
+   "voice": "ko"
+  },
+  {
+   "key": "문",
+   "text": "문",
+   "voice": "ko"
+  },
+  {
+   "key": "뭄",
+   "text": "뭄",
+   "voice": "ko"
+  },
+  {
+   "key": "물",
+   "text": "물",
+   "voice": "ko"
+  },
+  {
+   "key": "묵",
+   "text": "묵",
+   "voice": "ko"
+  },
+  {
+   "key": "뭅",
+   "text": "뭅",
+   "voice": "ko"
+  },
+  {
+   "key": "망",
+   "text": "망",
+   "voice": "ko"
+  },
+  {
+   "key": "만",
+   "text": "만",
+   "voice": "ko"
+  },
+  {
+   "key": "맘",
+   "text": "맘",
+   "voice": "ko"
+  },
+  {
+   "key": "말",
+   "text": "말",
+   "voice": "ko"
+  },
+  {
+   "key": "막",
+   "text": "막",
+   "voice": "ko"
+  },
+  {
+   "key": "맙",
+   "text": "맙",
+   "voice": "ko"
+  },
+  {
+   "key": "양",
+   "text": "양",
+   "voice": "ko"
+  },
+  {
+   "key": "얀",
+   "text": "얀",
+   "voice": "ko"
+  },
+  {
+   "key": "얌",
+   "text": "얌",
+   "voice": "ko"
+  },
+  {
+   "key": "얄",
+   "text": "얄",
+   "voice": "ko"
+  },
+  {
+   "key": "약",
+   "text": "약",
+   "voice": "ko"
+  },
+  {
+   "key": "얍",
+   "text": "얍",
+   "voice": "ko"
+  },
+  {
+   "key": "징",
+   "text": "징",
+   "voice": "ko"
+  },
+  {
+   "key": "진",
+   "text": "진",
+   "voice": "ko"
+  },
+  {
+   "key": "짐",
+   "text": "짐",
+   "voice": "ko"
+  },
+  {
+   "key": "질",
+   "text": "질",
+   "voice": "ko"
+  },
+  {
+   "key": "직",
+   "text": "직",
+   "voice": "ko"
+  },
+  {
+   "key": "집",
+   "text": "집",
+   "voice": "ko"
+  },
+  {
+   "key": "잉",
+   "text": "잉",
+   "voice": "ko"
+  },
+  {
+   "key": "인",
+   "text": "인",
+   "voice": "ko"
+  },
+  {
+   "key": "임",
+   "text": "임",
+   "voice": "ko"
+  },
+  {
+   "key": "일",
+   "text": "일",
+   "voice": "ko"
+  },
+  {
+   "key": "익",
+   "text": "익",
+   "voice": "ko"
+  },
+  {
+   "key": "입",
+   "text": "입",
+   "voice": "ko"
+  },
+  {
+   "key": "옷",
+   "text": "옷",
+   "voice": "ko"
+  },
+  {
+   "key": "꽃",
+   "text": "꽃",
+   "voice": "ko"
+  },
+  {
+   "key": "밭",
+   "text": "밭",
+   "voice": "ko"
+  },
+  {
+   "key": "붓",
+   "text": "붓",
+   "voice": "ko"
+  },
+  {
+   "key": "빗",
+   "text": "빗",
+   "voice": "ko"
+  },
+  {
+   "key": "가방",
+   "text": "가방",
+   "voice": "ko"
+  },
+  {
+   "key": "사탕",
+   "text": "사탕",
+   "voice": "ko"
+  },
+  {
+   "key": "탕",
+   "text": "탕",
+   "voice": "ko"
+  },
+  {
+   "key": "공주",
+   "text": "공주",
+   "voice": "ko"
+  },
+  {
+   "key": "기린",
+   "text": "기린",
+   "voice": "ko"
+  },
+  {
+   "key": "린",
+   "text": "린",
+   "voice": "ko"
+  },
+  {
+   "key": "우산",
+   "text": "우산",
+   "voice": "ko"
+  },
+  {
+   "key": "사슴",
+   "text": "사슴",
+   "voice": "ko"
+  },
+  {
+   "key": "슴",
+   "text": "슴",
+   "voice": "ko"
+  },
+  {
+   "key": "엄마",
+   "text": "엄마",
+   "voice": "ko"
+  },
+  {
+   "key": "엄",
+   "text": "엄",
+   "voice": "ko"
+  },
+  {
+   "key": "별",
+   "text": "별",
+   "voice": "ko"
+  },
+  {
+   "key": "수박",
+   "text": "수박",
+   "voice": "ko"
+  },
+  {
+   "key": "책",
+   "text": "책",
+   "voice": "ko"
+  },
+  {
+   "key": "컵",
+   "text": "컵",
+   "voice": "ko"
+  },
+  {
+   "key": "공룡",
+   "text": "공룡",
+   "voice": "ko"
+  },
+  {
+   "key": "룡",
+   "text": "룡",
+   "voice": "ko"
+  },
+  {
+   "key": "양말",
+   "text": "양말",
+   "voice": "ko"
+  },
+  {
+   "key": "연필",
+   "text": "연필",
+   "voice": "ko"
+  },
+  {
+   "key": "연",
+   "text": "연",
+   "voice": "ko"
+  },
+  {
+   "key": "필",
+   "text": "필",
+   "voice": "ko"
+  },
+  {
+   "key": "신발",
+   "text": "신발",
+   "voice": "ko"
+  },
+  {
+   "key": "신",
+   "text": "신",
+   "voice": "ko"
+  },
+  {
+   "key": "사람",
+   "text": "사람",
+   "voice": "ko"
+  },
+  {
+   "key": "람",
+   "text": "람",
+   "voice": "ko"
+  },
+  {
+   "key": "거북",
+   "text": "거북",
+   "voice": "ko"
+  },
+  {
+   "key": "북",
+   "text": "북",
+   "voice": "ko"
+  },
+  {
+   "key": "큰 곰 한 마리",
+   "text": "큰 곰 한 마리",
+   "voice": "ko"
+  },
+  {
+   "key": "큰",
+   "text": "큰",
+   "voice": "ko"
+  },
+  {
+   "key": "한",
+   "text": "한",
+   "voice": "ko"
+  },
+  {
+   "key": "마리",
+   "text": "마리",
+   "voice": "ko"
+  },
+  {
+   "key": "빨간 공 하나",
+   "text": "빨간 공 하나",
+   "voice": "ko"
+  },
+  {
+   "key": "빨간",
+   "text": "빨간",
+   "voice": "ko"
+  },
+  {
+   "key": "하나",
+   "text": "하나",
+   "voice": "ko"
+  },
+  {
+   "key": "노란 별 두 개",
+   "text": "노란 별 두 개",
+   "voice": "ko"
+  },
+  {
+   "key": "노란",
+   "text": "노란",
+   "voice": "ko"
+  },
+  {
+   "key": "개",
+   "text": "개",
+   "voice": "ko"
+  },
+  {
+   "key": "꼬",
+   "text": "꼬",
+   "voice": "ko"
+  },
+  {
+   "key": "채",
+   "text": "채",
+   "voice": "ko"
+  },
+  {
+   "key": "응",
+   "text": "응",
+   "voice": "ko"
+  },
+  {
+   "key": "은",
+   "text": "은",
+   "voice": "ko"
+  },
+  {
+   "key": "음",
+   "text": "음",
+   "voice": "ko"
+  },
+  {
+   "key": "을",
+   "text": "을",
+   "voice": "ko"
+  },
+  {
+   "key": "윽",
+   "text": "윽",
+   "voice": "ko"
+  },
+  {
+   "key": "읍",
+   "text": "읍",
+   "voice": "ko"
+  },
+  {
+   "key": "읃",
+   "text": "읃",
+   "voice": "ko"
+  },
+  {
+   "key": "b_hello",
+   "text": "받침놀이에 온 걸 환영해!",
+   "voice": "ko"
+  },
+  {
+   "key": "b_new",
+   "text": "새 받침 친구를 만나 볼까?",
+   "voice": "ko"
+  },
+  {
+   "key": "b_meet",
+   "text": "두 친구를 붙여 봐!",
+   "voice": "ko"
+  },
+  {
+   "key": "b_merge",
+   "text": "받침이 붙으면 소리가 달라져!",
+   "voice": "ko"
+  },
+  {
+   "key": "b_make",
+   "text": "빈칸에 맞는 받침을 넣어 봐!",
+   "voice": "ko"
+  },
+  {
+   "key": "b_sent",
+   "text": "그림을 보고 문장을 만들어 봐!",
+   "voice": "ko"
+  },
+  {
+   "key": "b_play",
+   "text": "글자를 골라 받침을 붙여 봐!",
+   "voice": "ko"
+  },
+  {
+   "key": "village_hello",
+   "text": "우리 마을이야! 놀이를 하면 마을이 커져!",
+   "voice": "ko"
+  },
+  {
+   "key": "village_empty",
+   "text": "놀이를 하면 마을에 집이 생겨!",
+   "voice": "ko"
+  },
+  {
+   "key": "b_clear",
+   "text": "참 잘했어! 마을이 커졌어!",
+   "voice": "ko"
+  }
+ ],
+ "en": [
+  {
+   "key": "강",
+   "text": "강",
+   "voice": "ko"
+  },
+  {
+   "key": "간",
+   "text": "간",
+   "voice": "ko"
+  },
+  {
+   "key": "감",
+   "text": "감",
+   "voice": "ko"
+  },
+  {
+   "key": "갈",
+   "text": "갈",
+   "voice": "ko"
+  },
+  {
+   "key": "각",
+   "text": "각",
+   "voice": "ko"
+  },
+  {
+   "key": "갑",
+   "text": "갑",
+   "voice": "ko"
+  },
+  {
+   "key": "공",
+   "text": "공",
+   "voice": "ko"
+  },
+  {
+   "key": "곤",
+   "text": "곤",
+   "voice": "ko"
+  },
+  {
+   "key": "곰",
+   "text": "곰",
+   "voice": "ko"
+  },
+  {
+   "key": "골",
+   "text": "골",
+   "voice": "ko"
+  },
+  {
+   "key": "곡",
+   "text": "곡",
+   "voice": "ko"
+  },
+  {
+   "key": "곱",
+   "text": "곱",
+   "voice": "ko"
+  },
+  {
+   "key": "궁",
+   "text": "궁",
+   "voice": "ko"
+  },
+  {
+   "key": "군",
+   "text": "군",
+   "voice": "ko"
+  },
+  {
+   "key": "굼",
+   "text": "굼",
+   "voice": "ko"
+  },
+  {
+   "key": "굴",
+   "text": "굴",
+   "voice": "ko"
+  },
+  {
+   "key": "국",
+   "text": "국",
+   "voice": "ko"
+  },
+  {
+   "key": "굽",
+   "text": "굽",
+   "voice": "ko"
+  },
+  {
+   "key": "콩",
+   "text": "콩",
+   "voice": "ko"
+  },
+  {
+   "key": "콘",
+   "text": "콘",
+   "voice": "ko"
+  },
+  {
+   "key": "콤",
+   "text": "콤",
+   "voice": "ko"
+  },
+  {
+   "key": "콜",
+   "text": "콜",
+   "voice": "ko"
+  },
+  {
+   "key": "콕",
+   "text": "콕",
+   "voice": "ko"
+  },
+  {
+   "key": "콥",
+   "text": "콥",
+   "voice": "ko"
+  },
+  {
+   "key": "방",
+   "text": "방",
+   "voice": "ko"
+  },
+  {
+   "key": "반",
+   "text": "반",
+   "voice": "ko"
+  },
+  {
+   "key": "밤",
+   "text": "밤",
+   "voice": "ko"
+  },
+  {
+   "key": "발",
+   "text": "발",
+   "voice": "ko"
+  },
+  {
+   "key": "박",
+   "text": "박",
+   "voice": "ko"
+  },
+  {
+   "key": "밥",
+   "text": "밥",
+   "voice": "ko"
+  },
+  {
+   "key": "상",
+   "text": "상",
+   "voice": "ko"
+  },
+  {
+   "key": "산",
+   "text": "산",
+   "voice": "ko"
+  },
+  {
+   "key": "삼",
+   "text": "삼",
+   "voice": "ko"
+  },
+  {
+   "key": "살",
+   "text": "살",
+   "voice": "ko"
+  },
+  {
+   "key": "삭",
+   "text": "삭",
+   "voice": "ko"
+  },
+  {
+   "key": "삽",
+   "text": "삽",
+   "voice": "ko"
+  },
+  {
+   "key": "송",
+   "text": "송",
+   "voice": "ko"
+  },
+  {
+   "key": "손",
+   "text": "손",
+   "voice": "ko"
+  },
+  {
+   "key": "솜",
+   "text": "솜",
+   "voice": "ko"
+  },
+  {
+   "key": "솔",
+   "text": "솔",
+   "voice": "ko"
+  },
+  {
+   "key": "속",
+   "text": "속",
+   "voice": "ko"
+  },
+  {
+   "key": "솝",
+   "text": "솝",
+   "voice": "ko"
+  },
+  {
+   "key": "눙",
+   "text": "눙",
+   "voice": "ko"
+  },
+  {
+   "key": "눈",
+   "text": "눈",
+   "voice": "ko"
+  },
+  {
+   "key": "눔",
+   "text": "눔",
+   "voice": "ko"
+  },
+  {
+   "key": "눌",
+   "text": "눌",
+   "voice": "ko"
+  },
+  {
+   "key": "눅",
+   "text": "눅",
+   "voice": "ko"
+  },
+  {
+   "key": "눕",
+   "text": "눕",
+   "voice": "ko"
+  },
+  {
+   "key": "동",
+   "text": "동",
+   "voice": "ko"
+  },
+  {
+   "key": "돈",
+   "text": "돈",
+   "voice": "ko"
+  },
+  {
+   "key": "돔",
+   "text": "돔",
+   "voice": "ko"
+  },
+  {
+   "key": "돌",
+   "text": "돌",
+   "voice": "ko"
+  },
+  {
+   "key": "독",
+   "text": "독",
+   "voice": "ko"
+  },
+  {
+   "key": "돕",
+   "text": "돕",
+   "voice": "ko"
+  },
+  {
+   "key": "당",
+   "text": "당",
+   "voice": "ko"
+  },
+  {
+   "key": "단",
+   "text": "단",
+   "voice": "ko"
+  },
+  {
+   "key": "담",
+   "text": "담",
+   "voice": "ko"
+  },
+  {
+   "key": "달",
+   "text": "달",
+   "voice": "ko"
+  },
+  {
+   "key": "닥",
+   "text": "닥",
+   "voice": "ko"
+  },
+  {
+   "key": "답",
+   "text": "답",
+   "voice": "ko"
+  },
+  {
+   "key": "뭉",
+   "text": "뭉",
+   "voice": "ko"
+  },
+  {
+   "key": "문",
+   "text": "문",
+   "voice": "ko"
+  },
+  {
+   "key": "뭄",
+   "text": "뭄",
+   "voice": "ko"
+  },
+  {
+   "key": "물",
+   "text": "물",
+   "voice": "ko"
+  },
+  {
+   "key": "묵",
+   "text": "묵",
+   "voice": "ko"
+  },
+  {
+   "key": "뭅",
+   "text": "뭅",
+   "voice": "ko"
+  },
+  {
+   "key": "망",
+   "text": "망",
+   "voice": "ko"
+  },
+  {
+   "key": "만",
+   "text": "만",
+   "voice": "ko"
+  },
+  {
+   "key": "맘",
+   "text": "맘",
+   "voice": "ko"
+  },
+  {
+   "key": "말",
+   "text": "말",
+   "voice": "ko"
+  },
+  {
+   "key": "막",
+   "text": "막",
+   "voice": "ko"
+  },
+  {
+   "key": "맙",
+   "text": "맙",
+   "voice": "ko"
+  },
+  {
+   "key": "양",
+   "text": "양",
+   "voice": "ko"
+  },
+  {
+   "key": "얀",
+   "text": "얀",
+   "voice": "ko"
+  },
+  {
+   "key": "얌",
+   "text": "얌",
+   "voice": "ko"
+  },
+  {
+   "key": "얄",
+   "text": "얄",
+   "voice": "ko"
+  },
+  {
+   "key": "약",
+   "text": "약",
+   "voice": "ko"
+  },
+  {
+   "key": "얍",
+   "text": "얍",
+   "voice": "ko"
+  },
+  {
+   "key": "징",
+   "text": "징",
+   "voice": "ko"
+  },
+  {
+   "key": "진",
+   "text": "진",
+   "voice": "ko"
+  },
+  {
+   "key": "짐",
+   "text": "짐",
+   "voice": "ko"
+  },
+  {
+   "key": "질",
+   "text": "질",
+   "voice": "ko"
+  },
+  {
+   "key": "직",
+   "text": "직",
+   "voice": "ko"
+  },
+  {
+   "key": "집",
+   "text": "집",
+   "voice": "ko"
+  },
+  {
+   "key": "잉",
+   "text": "잉",
+   "voice": "ko"
+  },
+  {
+   "key": "인",
+   "text": "인",
+   "voice": "ko"
+  },
+  {
+   "key": "임",
+   "text": "임",
+   "voice": "ko"
+  },
+  {
+   "key": "일",
+   "text": "일",
+   "voice": "ko"
+  },
+  {
+   "key": "익",
+   "text": "익",
+   "voice": "ko"
+  },
+  {
+   "key": "입",
+   "text": "입",
+   "voice": "ko"
+  },
+  {
+   "key": "옷",
+   "text": "옷",
+   "voice": "ko"
+  },
+  {
+   "key": "꽃",
+   "text": "꽃",
+   "voice": "ko"
+  },
+  {
+   "key": "밭",
+   "text": "밭",
+   "voice": "ko"
+  },
+  {
+   "key": "붓",
+   "text": "붓",
+   "voice": "ko"
+  },
+  {
+   "key": "빗",
+   "text": "빗",
+   "voice": "ko"
+  },
+  {
+   "key": "가방",
+   "text": "가방",
+   "voice": "ko"
+  },
+  {
+   "key": "사탕",
+   "text": "사탕",
+   "voice": "ko"
+  },
+  {
+   "key": "탕",
+   "text": "탕",
+   "voice": "ko"
+  },
+  {
+   "key": "공주",
+   "text": "공주",
+   "voice": "ko"
+  },
+  {
+   "key": "기린",
+   "text": "기린",
+   "voice": "ko"
+  },
+  {
+   "key": "린",
+   "text": "린",
+   "voice": "ko"
+  },
+  {
+   "key": "우산",
+   "text": "우산",
+   "voice": "ko"
+  },
+  {
+   "key": "사슴",
+   "text": "사슴",
+   "voice": "ko"
+  },
+  {
+   "key": "슴",
+   "text": "슴",
+   "voice": "ko"
+  },
+  {
+   "key": "엄마",
+   "text": "엄마",
+   "voice": "ko"
+  },
+  {
+   "key": "엄",
+   "text": "엄",
+   "voice": "ko"
+  },
+  {
+   "key": "별",
+   "text": "별",
+   "voice": "ko"
+  },
+  {
+   "key": "수박",
+   "text": "수박",
+   "voice": "ko"
+  },
+  {
+   "key": "책",
+   "text": "책",
+   "voice": "ko"
+  },
+  {
+   "key": "컵",
+   "text": "컵",
+   "voice": "ko"
+  },
+  {
+   "key": "공룡",
+   "text": "공룡",
+   "voice": "ko"
+  },
+  {
+   "key": "룡",
+   "text": "룡",
+   "voice": "ko"
+  },
+  {
+   "key": "양말",
+   "text": "양말",
+   "voice": "ko"
+  },
+  {
+   "key": "연필",
+   "text": "연필",
+   "voice": "ko"
+  },
+  {
+   "key": "연",
+   "text": "연",
+   "voice": "ko"
+  },
+  {
+   "key": "필",
+   "text": "필",
+   "voice": "ko"
+  },
+  {
+   "key": "신발",
+   "text": "신발",
+   "voice": "ko"
+  },
+  {
+   "key": "신",
+   "text": "신",
+   "voice": "ko"
+  },
+  {
+   "key": "사람",
+   "text": "사람",
+   "voice": "ko"
+  },
+  {
+   "key": "람",
+   "text": "람",
+   "voice": "ko"
+  },
+  {
+   "key": "거북",
+   "text": "거북",
+   "voice": "ko"
+  },
+  {
+   "key": "북",
+   "text": "북",
+   "voice": "ko"
+  },
+  {
+   "key": "큰 곰 한 마리",
+   "text": "큰 곰 한 마리",
+   "voice": "ko"
+  },
+  {
+   "key": "큰",
+   "text": "큰",
+   "voice": "ko"
+  },
+  {
+   "key": "한",
+   "text": "한",
+   "voice": "ko"
+  },
+  {
+   "key": "마리",
+   "text": "마리",
+   "voice": "ko"
+  },
+  {
+   "key": "빨간 공 하나",
+   "text": "빨간 공 하나",
+   "voice": "ko"
+  },
+  {
+   "key": "빨간",
+   "text": "빨간",
+   "voice": "ko"
+  },
+  {
+   "key": "하나",
+   "text": "하나",
+   "voice": "ko"
+  },
+  {
+   "key": "노란 별 두 개",
+   "text": "노란 별 두 개",
+   "voice": "ko"
+  },
+  {
+   "key": "노란",
+   "text": "노란",
+   "voice": "ko"
+  },
+  {
+   "key": "개",
+   "text": "개",
+   "voice": "ko"
+  },
+  {
+   "key": "꼬",
+   "text": "꼬",
+   "voice": "ko"
+  },
+  {
+   "key": "채",
+   "text": "채",
+   "voice": "ko"
+  },
+  {
+   "key": "응",
+   "text": "응",
+   "voice": "ko"
+  },
+  {
+   "key": "은",
+   "text": "은",
+   "voice": "ko"
+  },
+  {
+   "key": "음",
+   "text": "음",
+   "voice": "ko"
+  },
+  {
+   "key": "을",
+   "text": "을",
+   "voice": "ko"
+  },
+  {
+   "key": "윽",
+   "text": "윽",
+   "voice": "ko"
+  },
+  {
+   "key": "읍",
+   "text": "읍",
+   "voice": "ko"
+  },
+  {
+   "key": "읃",
+   "text": "읃",
+   "voice": "ko"
+  },
+  {
+   "key": "b_hello",
+   "text": "Welcome to Batchim Play!",
+   "voice": "en"
+  },
+  {
+   "key": "b_new",
+   "text": "Let's meet a new batchim friend!",
+   "voice": "en"
+  },
+  {
+   "key": "b_meet",
+   "text": "Put the two friends together!",
+   "voice": "en"
+  },
+  {
+   "key": "b_merge",
+   "text": "Add a batchim and the sound changes!",
+   "voice": "en"
+  },
+  {
+   "key": "b_make",
+   "text": "Put the right batchim in the empty spot!",
+   "voice": "en"
+  },
+  {
+   "key": "b_sent",
+   "text": "Look at the picture and build the sentence!",
+   "voice": "en"
+  },
+  {
+   "key": "b_play",
+   "text": "Pick a letter and add a batchim!",
+   "voice": "en"
+  },
+  {
+   "key": "village_hello",
+   "text": "This is your village! Play to make it grow!",
+   "voice": "en"
+  },
+  {
+   "key": "village_empty",
+   "text": "Play a game to build your first house!",
+   "voice": "en"
+  },
+  {
+   "key": "b_clear",
+   "text": "Great job! Your village grew!",
+   "voice": "en"
+  }
+ ]
+}
