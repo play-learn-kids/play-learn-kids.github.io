@@ -710,6 +710,33 @@ button:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
 .v-almost .an svg { filter: brightness(0) opacity(.35); }
 @media (orientation: landscape) and (max-height: 500px) { .v-next { display: none; } }
 
+/* 큰 태블릿(갤럭시탭 S10+ 등): 시계탑·집·동물을 크게 */
+@media (min-width: 760px) and (min-height: 760px) {
+  .v-tower { width: clamp(200px, 26vh, 320px); }
+  .v-lot { height: clamp(120px, 15vh, 230px); }
+  .v-lot .an { --s: clamp(60px, 9vh, 120px); }
+  .v-plate { font-size: 16px; }
+  .v-house { max-width: 220px; }
+  .v-deco { font-size: 44px; }
+  .v-garden { max-height: 110px; }
+  .v-navbtn { font-size: 20px; padding: 12px 6px; }
+  .v-nav-ico { font-size: 32px; }
+  .v-next { width: min(100%, 560px); padding: 6px 16px 6px 8px; }
+  .v-next .an { --s: 56px; }
+  .v-next-t { font-size: 15px; }
+  .v-next-t b { font-size: 19px; }
+  .v-bar { height: 16px; }
+  .v-star, .v-lang span { font-size: 22px; }
+  .v-now { font-size: 20px; }
+  .mg-stage { --host: clamp(70px, 9vh, 110px); }
+}
+@media (orientation: landscape) and (min-width: 1200px) and (min-height: 760px) {
+  .v-scene { grid-template-columns: minmax(260px, 30%) 1fr; }
+  .v-tower { width: clamp(220px, 33vh, 320px); }
+  .v-lot { height: clamp(140px, 24vh, 240px); }
+  .v-lot .an { --s: clamp(70px, 12vh, 120px); }
+}
+
 </style>
 <script>window.CV_PAGE={lang:'en',base:'../assets/clock/'}</script>
 <div id="app" class="mg-app"></div>
