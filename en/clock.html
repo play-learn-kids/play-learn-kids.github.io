@@ -2113,7 +2113,7 @@ button:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
   MG.limitRow = () => {
     const CH = [2, 3, 4, 6, 0];
     const seg = el('div', 's-parent-seg');
-    const cur = () => MG.store.get('dayLimit', 3);
+    const cur = () => MG.store.get('dayLimit', 6);
     const draw = () => {
       seg.innerHTML = '';
       CH.forEach((n) => {
@@ -2143,7 +2143,7 @@ button:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
   MG.stars = () => MG.store.get('coins', 0);
   MG.addStars = (n) => MG.store.set('coins', Math.max(0, MG.stars() + n));
   MG.day = () => { const d = MG.store.get('day', null); return d && d.d === MG.today() ? d : { d: MG.today(), n: 0, gift: false }; };
-  MG.dayLimit = () => MG.store.get('dayLimit', 3);
+  MG.dayLimit = () => MG.store.get('dayLimit', 6);
   MG.dayOver = () => MG.dayLimit() > 0 && MG.day().n >= MG.dayLimit();
   MG.friends = () => CV.ANIMALS.slice(0, Math.min(CV.ANIMALS.length, 1 + MG.progress.cleared()));
   const SHOP = [
